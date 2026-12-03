@@ -541,6 +541,8 @@ def end_day(game_vars, farm):
 
 def bubble_sort(lista):
 
+    if len(lista) < 2:
+        return lista
     n = len(lista)
 
     for i in range(n):
